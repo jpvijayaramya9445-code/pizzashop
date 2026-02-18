@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop</title>
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+    <header>
+        <h1>Welcome To The Pizza Shop</h1>
+        <p class="five">
+            <ul>
+                <li><a href="#i1">About Us</a></li>
+                <br><li><a href="#i2">Today Menu</a></li>
+                <br><li><a href="#i3">Contact Us</a></li>
+            </ul>
+        </p>
+
+        <hr>
+        <div class="one">
+           <img src="images/pizza.jpg" alt="picture" title="Pizza Picture" width="300" height="300">
+        </div>
+        <div class="two">
+           <img src="images/pizza2.jpg" alt="picture" title="Pizza Picture" width="300" height="300">
+        </div>
+        <div class="three">
+           <img src="images/pizza3.jpg" alt="picture" title="Pizza Picture" width="300" height="300">
+        </div>
+        <div class="four">
+           <img src="images/pizza4.jpg" alt="picture" title="Pizza Picture" width="300" height="300">
+        </div>
+        <hr>
+    </header>
+
+    <main>
+            <section id="i1">
+                <h2>About Us</h2>
+                <p>We are a local pizza shop dedicated to serving fresh and delicious pizzas<span>🍕</span>.
+                    <ul>
+                        <li>Our pizzas are made using <em><strong>high quality ingredients</strong></em>and freshly prepared dough.</li>
+                        <li>We focus on delivering great taste while maintaining proper hygiene.</li>
+                        <li>Affortable pricing and customer satisfaction are our top prriorities.</li>
+                        <li>We aim to create a friently place where everyone can enjoy good food together.</li></p>
+                    </ul>
+            </section>
+            <hr>
+            <section id="i2">
+                <h3>Today Menu</h3>
+                <table>
+                    <caption ><strong>Menu</strong></caption>
+                    <thead>
+                        <tr>
+                            <th>Pizzas</th>
+                            <th>Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Margherita Pizza</td>
+                            <td>₹159</td>
+                        </tr>
+                        <tr>
+                            <td>Veggie Delight Pizza</td>
+                            <td>₹129</td>
+                        </tr>
+                        <tr>
+                            <td>Cheese Burst Pizza</td>
+                            <td>₹160</td>
+                        </tr>
+                        <tr>
+                            <td>Pepperoni Pizza</td>
+                            <td>₹200</td>
+                        </tr>
+                        <tr>
+                            <td>Mushroom Pizza</td>
+                            <td>₹179</td>
+                        </tr>
+                    </tbody>
+                </table>
+        </section>
+        <hr>
+        <section id="i3">
+            <h3><strong>Contact Us</strong></h3>
+            <form action="https://httpbin.org/get",method="get">
+            <fieldset>
+                <legend><strong>Send Message</strong></legend>
+                <p>
+                <label for="yourName">Your Name:</label>
+                <input type="text" name="firstName" id="firstName" placeholder="your name" autocomplete="on" required>
+                </p>
+                <p>
+                <label for="emailId">Your Email:</label>
+                <input type="email" name="email" id="emailId" placeholder="your Email" autocomplete="on" required>
+                </p>
+                
+                <br><br>
+
+                <fieldset>
+                    <legend><em><strong>Different Types Of Pizzas🍕</strong></em></legend>
+                    <p>
+                        <label for="margheritaPizza">Margherita Pizza</label>
+                        <input type="checkbox" name="pizza" id="margheritaPizza" value="pizza">
+                    </p>
+                    <p>
+                        <label for="veggiedelightPizza">Veggie Delight Pizza</label>
+                        <input type="checkbox" name="pizza" id="veggiedelightPizza" value="pizza">
+                    </p>
+                        <label for="cheeseburstPizza">Cheese Burst Pizza</label>
+                        <input type="checkbox" name="pizza" id="cheeseburstPizza" value="pizza">
+                    </p>
+                    <p>
+                        <label for="pepperoniPizza">Pepperoni Pizza</label>
+                        <input type="checkbox" name="pizza" id="pepperoniPizza" value="pizza">
+                    </p>
+                        <label for="mushroomPizza">Mushroom Pizza</label>
+                        <input type="checkbox" name="pizza" id="mushroomPizza" value="pizza">
+                    </p>
+                    </fieldset>
+
+                    <br><br>
+
+                    <fieldset>
+                        <legend>Your Message</legend>
+                        <p>
+                            <textarea name="message" id="message" cols="30" rows="10" placeholder="Type Your Message"></textarea>
+                        </p>
+                    </fieldset>
+
+                    <br><br>
+
+                    <button type="submit">Submit</button>
+                    <button type="submit" formaction="https://httpbin.org/post" formmethod="post">Post</button>
+                    <button type="reset">Reset</button>
+            </fieldset>
+            </form>
+        </section>
+    </main>
+    
+   <footer>
+        <hr>
+        <h4><strong>📍&nbsp; Address:</strong></h4>
+            <p>No.5,KK Nagar Main Road,
+            <br>Madurai-625020,
+            <br>TamilNadu,India.
+            </p>
+
+        <hr>
+        <p><a href="#">Back To Top☝️</a></p>
+   </footer>
+</body>
+</html>

@@ -1,0 +1,45 @@
+*{
+    background-color:gold;
+}
+.five{
+    text-align: center;
+    list-style-type: disc;
+}
+.one{
+   border-width: 5px;
+   border-style: solid;
+   border-color: crimson;
+   display: inline-block;
+   margin-right: 15px;
+}
+.two{
+   border-width: 5px;
+   border-style: solid;
+   border-color: crimson;
+   display: inline-block;
+   margin-right: 15px;
+}
+.three{
+   border-width: 5px;
+   border-style: solid;
+   border-color: crimson;
+   display: inline-block;
+   margin-right: 15px;
+}
+.four{
+   border-width: 5px;
+   border-style: solid;
+   border-color: crimson;
+   display: inline-block;
+   margin-right: 15px;
+}
+    
+table,th,tr,td,caption{
+    
+    border: 1px;
+    border-style: solid;
+    font-family: 'Courier New', Courier, monospace;
+    border-collapse: collapse;
+    padding: 0.5em;
+    margin-left: 50px;
+}
